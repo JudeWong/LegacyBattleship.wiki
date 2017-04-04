@@ -9,3 +9,6 @@
 ***
 
 # **3) Ideas and new features**
+### Jude Wong
+* Add a rotate function when placing ship on grid
+* Add different function for each ship. For example, some ships can be attack with area attack.
