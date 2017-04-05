@@ -12,3 +12,8 @@
 ### Jude Wong
 * Add a rotate function when placing ship on grid
 * Add different function for each ship. For example, some ships can be attack with area attack.
+
+***
+
+# **4) List of unused files**
+* BattleShipGame.vb is unused because this file is implemented for two human players.
