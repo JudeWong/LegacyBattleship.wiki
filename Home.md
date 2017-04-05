@@ -18,9 +18,9 @@
 * Insert more music theme and allow user to select their favorite music theme.
 
 ### Lau Yi Cheng
-*Add a function that allows player to speedup the game.
-*Add a function that allows player to save their game while the game isn't over yet, so that they can continue that saved game.
-*Add a function that allows player to share their game result to the social media such as Facebook.
+* Add a function that allows player to speedup the game.
+* Add a function that allows player to save their game while the game isn't over yet, so that they can continue that saved game.
+* Add a function that allows player to share their game result to the social media such as Facebook.
 
 ***
 
