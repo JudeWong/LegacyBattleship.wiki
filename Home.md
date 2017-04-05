@@ -17,3 +17,10 @@
 
 # **4) List of unused files**
 * BattleShipGame.vb is unused because this file is implemented for two human players.
+
+***
+
+# **5) Check TODO, BUG or FIXME comments in the code base
+* There are not obvious TODO, BUF or FIXME comments in the code base. All the comments are describing the details of that particular statements.
+
+***
