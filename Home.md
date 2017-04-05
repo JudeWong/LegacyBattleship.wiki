@@ -13,6 +13,10 @@
 * Add a rotate function when placing ship on grid
 * Add different function for each ship. For example, some ships can be attack with area attack.
 
+### Hii Puong Hock
+* Add more sound effects when ship is being destroyed, inform the player that his/her ship was destroyed.
+* Insert more music theme and allow user to select their favorite music theme.
+
 ***
 
 # **4) List of unused files**
