@@ -43,7 +43,7 @@
 6. GameResources.vb - The GameResources is responsible to get all the src into the program.
 7. GameState.vb - The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
 8. HighScoreController.vb - Controls displaying and collecting high score data.
-* 9. MenuController.vb - The menu controller handles the drawing and the user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
+9. MenuController.vb - The menu controller handles the drawing and the user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
 10. UntilityFunctions.vb - This includes a number of utility methods for drawing and interacting with The Mouse.
 11. AIHardPlayer.vb - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
 12. AIMediumPlayer.vb - The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship.
@@ -61,5 +61,11 @@
 24. ShipName.vb - The names of all of the ships in the game.
 25. Tile.vb - Tile knows its location on the grid, if it is a ship and if it has been shot before.
 26. TileView.vb - The values that are visible for a given tile.
+
+***
+
+# **7) Available tools to convert codes from VB to C#**
+* Telerik Code Converter
+* CodeTranslator: Code Translation From VB.NET < - > C# < - > TypeScript < - > Java
 
 ***
