@@ -35,7 +35,7 @@
 ***
 
 # **6) List of all files**
-* 1. DeploymentController.vb - The DeploymentController controls the players actions during the deployment phase.
+1. DeploymentController.vb - The DeploymentController controls the players actions during the deployment phase.
 * 2. DiscoveryController.vb - The battle phase is handled by the DiscoveryController.
 * 3. EndingGameController.vb - The EndingGameController is responsible for managing the interactions at the end of a game.
 * 4. GameController.vb - The GameController is responsible for controlling the game, managing user input and displaying the current state of the game.
